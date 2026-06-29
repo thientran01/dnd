@@ -1,0 +1,19 @@
+{
+  "name": "mythwright",
+  "version": "1.0.0",
+  "description": "Multiplayer tabletop RPG where Claude is the Game Master. Up to 6 players, no rules knowledge required.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test-dice.js && node test-rules.js && node test-campaign.js",
+    "test:integration": "node test-integration.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.30.1",
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5"
+  }
+}

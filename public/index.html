@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content" />
+  <meta name="theme-color" content="#0e0c14" />
+  <title>Mythwright — your AI Dungeon Master</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=EB+Garamond:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app">
+    <div id="screen"><!-- screens render here --></div>
+  </div>
+
+  <!-- floating layers -->
+  <div id="reactions" aria-hidden="true"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- how-to-play modal -->
+  <div id="howto" class="modal-backdrop" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-label="How to play">
+      <h2>How to play</h2>
+      <p><strong>Mythwright</strong> is a cooperative storytelling game. An AI Game Master runs a fantasy adventure — you and your friends are the heroes. <em>No rules knowledge needed.</em></p>
+      <ol>
+        <li><strong>Make a hero.</strong> Pick a class (Fighter, Wizard, Rogue…) and a name. Stats are handled for you.</li>
+        <li><strong>The GM sets the scene</strong> and asks what you do.</li>
+        <li><strong>Type what your hero does</strong> in plain English — "I sneak toward the door," "I swing my sword at the goblin," "I try to charm the guard." Then submit your action.</li>
+        <li><strong>The host hits "Resolve round."</strong> The GM weaves everyone's actions together, rolls any dice needed, and narrates what happens.</li>
+        <li><strong>Repeat</strong> and watch your story unfold. Earn XP, find loot, level up.</li>
+      </ol>
+      <p class="muted">Dice are rolled by the server, so outcomes are fair — even the GM can't fudge them. A hero at 0 HP is downed, not dead; your friends can help you up.</p>
+      <button class="btn" data-close-howto>Got it</button>
+    </div>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
